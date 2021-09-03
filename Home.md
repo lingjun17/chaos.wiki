@@ -279,13 +279,3 @@ This can cause Markdown Here to be confused about what rendering method to use. 
 [Hallo](http://hallojs.org/) is a simple rich editor. Markdown Here seems to work reasonably well with it.
 
 <a name="wysihtml5"/>
-
-#### wysihtml5
-
-[wysihtml5](https://github.com/xing/wysihtml5) is also an open-source rich editor. It inserts `<br>` on each `Enter`. Markdown Here seems to work pretty well with it.
-
-<a name="bootstrap-wysihtml5"/>
-
-##### bootstrap-wysihtml5
-
-[bootstrap-wysihtml5](http://jhollingworth.github.io/bootstrap-wysihtml5/) is based on wysihtml5 for use with the Twitter Bootstrap web toolkit. Markdown Here works well with it as well.
